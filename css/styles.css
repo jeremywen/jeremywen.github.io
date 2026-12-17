@@ -25,7 +25,6 @@ h5 {
     border-color: lightgray;
     border-style: solid;
     padding: 1rem;
-    box-shadow: rgba(0, 0, 0, 0.24) 0px 2px 8px 0px;
 }
 
 .message.long {
@@ -47,7 +46,6 @@ summary {
     margin-right: auto;
     width: 80%;
     background-color: rgb(25, 150, 252);
-    box-shadow: rgba(0, 0, 0, 0.24) 0px 2px 8px 0px;
 }
 
 .card:hover {
